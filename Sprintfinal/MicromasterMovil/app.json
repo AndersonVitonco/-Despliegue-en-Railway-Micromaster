@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "MicroMaster",
+    "slug": "MicromasterMovil",
+    "version": "1.0.0",
+    "scheme": "micromaster",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FAF7F4",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.micromaster.movil"
+    },
+    "android": {
+      "package": "com.micromaster.movil",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F294A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "apiBaseUrl": "http://10.0.2.2:8000/api"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0F294A"
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
